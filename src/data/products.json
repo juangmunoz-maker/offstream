@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1, "category_id": 1, "name": "Hoodie Oversize Mirada",
+    "description": "Algodón pesado, capucha amplia y caída relajada. El símbolo de la marca bordado al pecho.",
+    "price": 219900, "image_url": "/products/hoodie-01.svg",
+    "sizes": [{ "size": "S", "stock": 6 }, { "size": "M", "stock": 8 }, { "size": "L", "stock": 5 }, { "size": "XL", "stock": 2 }],
+    "is_active": true, "created_at": "2026-08-15T10:00:00-05:00"
+  },
+  {
+    "id": 2, "category_id": 1, "name": "Hoodie Oversize Esencia",
+    "description": "Corte boxy, puños gruesos y bolsillo canguro. Un básico que pesa en el armario.",
+    "price": 229900, "image_url": "/products/hoodie-02.svg",
+    "sizes": [{ "size": "S", "stock": 3 }, { "size": "M", "stock": 7 }, { "size": "L", "stock": 0 }, { "size": "XL", "stock": 4 }],
+    "is_active": true, "created_at": "2026-08-15T10:05:00-05:00"
+  },
+  {
+    "id": 3, "category_id": 1, "name": "Hoodie Oversize Corriente",
+    "description": "Felpa suave por dentro y estructura limpia por fuera. Sin logos gritones.",
+    "price": 199900, "image_url": "/products/hoodie-03.svg",
+    "sizes": [{ "size": "S", "stock": 0 }, { "size": "M", "stock": 2 }, { "size": "L", "stock": 3 }, { "size": "XL", "stock": 1 }],
+    "is_active": true, "created_at": "2026-08-15T10:10:00-05:00"
+  },
+  {
+    "id": 4, "category_id": 1, "name": "Hoodie Oversize Silencio",
+    "description": "Tono negro suave, hombros caídos y costuras planas. Edición agotada.",
+    "price": 209900, "image_url": "/products/hoodie-04.svg",
+    "sizes": [{ "size": "S", "stock": 0 }, { "size": "M", "stock": 0 }, { "size": "L", "stock": 0 }, { "size": "XL", "stock": 0 }],
+    "is_active": true, "created_at": "2026-08-15T10:15:00-05:00"
+  },
+  {
+    "id": 5, "category_id": 2, "name": "Jogger Oversize Libertad",
+    "description": "Pierna amplia, cintura elástica con cordón y tobillo ajustado.",
+    "price": 169900, "image_url": "/products/jogger-01.svg",
+    "sizes": [{ "size": "S", "stock": 5 }, { "size": "M", "stock": 9 }, { "size": "L", "stock": 6 }, { "size": "XL", "stock": 3 }],
+    "is_active": true, "created_at": "2026-08-18T10:00:00-05:00"
+  },
+  {
+    "id": 6, "category_id": 2, "name": "Jogger Oversize Identidad",
+    "description": "Felpa ligera, bolsillos laterales profundos y caída recta.",
+    "price": 179900, "image_url": "/products/jogger-02.svg",
+    "sizes": [{ "size": "S", "stock": 2 }, { "size": "M", "stock": 4 }, { "size": "L", "stock": 4 }, { "size": "XL", "stock": 0 }],
+    "is_active": true, "created_at": "2026-08-18T10:05:00-05:00"
+  },
+  {
+    "id": 7, "category_id": 2, "name": "Jogger Oversize Presencia",
+    "description": "Tejido denso y silueta amplia. Combina con todo lo demás de la colección.",
+    "price": 159900, "image_url": "/products/jogger-03.svg",
+    "sizes": [{ "size": "S", "stock": 4 }, { "size": "M", "stock": 6 }, { "size": "L", "stock": 2 }, { "size": "XL", "stock": 1 }],
+    "is_active": true, "created_at": "2026-08-18T10:10:00-05:00"
+  },
+  {
+    "id": 8, "category_id": 3, "name": "Camiseta Oversize Carácter",
+    "description": "Algodón 220 g, cuello reforzado y hombro caído. El básico de la marca.",
+    "price": 99900, "image_url": "/products/tee-01.svg",
+    "sizes": [{ "size": "S", "stock": 10 }, { "size": "M", "stock": 12 }, { "size": "L", "stock": 8 }, { "size": "XL", "stock": 5 }],
+    "is_active": true, "created_at": "2026-08-22T10:00:00-05:00"
+  },
+  {
+    "id": 9, "category_id": 3, "name": "Camiseta Oversize Desvío",
+    "description": "Estampado discreto en la espalda y corte amplio. Pensada para usarse suelta.",
+    "price": 109900, "image_url": "/products/tee-02.svg",
+    "sizes": [{ "size": "S", "stock": 3 }, { "size": "M", "stock": 0 }, { "size": "L", "stock": 5 }, { "size": "XL", "stock": 2 }],
+    "is_active": true, "created_at": "2026-08-22T10:05:00-05:00"
+  },
+  {
+    "id": 10, "category_id": 3, "name": "Camiseta Oversize Negación",
+    "description": "Jersey suave, mangas largas hasta el codo y cuello limpio.",
+    "price": 89900, "image_url": "/products/tee-03.svg",
+    "sizes": [{ "size": "S", "stock": 7 }, { "size": "M", "stock": 9 }, { "size": "L", "stock": 6 }, { "size": "XL", "stock": 4 }],
+    "is_active": true, "created_at": "2026-08-22T10:10:00-05:00"
+  }
+]

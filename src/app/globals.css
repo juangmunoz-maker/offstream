@@ -1,0 +1,49 @@
+/*
+  ESTILOS GLOBALES (Tailwind CSS v4).
+  - @import "tailwindcss" activa Tailwind: permite usar clases como "text-xs" o "bg-ink".
+  - @theme define los colores de la marca. Cada --color-X crea clases como bg-X, text-X y border-X.
+  - @theme inline conecta las fuentes que carga layout.tsx con las clases font-sans y font-serif.
+  - @layer base: estilos generales (selección de texto, contorno al navegar con teclado).
+  - @utility crea clases propias: "eyebrow" y "container-page".
+*/
+@import "tailwindcss";
+
+@theme {
+  /* Neutros cálidos OFFSTREAM */
+  --color-paper: #faf9f7;      /* blanco cálido (fondo) */
+  --color-sand: #f1efeb;       /* gris muy suave (secciones) */
+  --color-line: #e4e1db;       /* bordes */
+  --color-stone: #a8a39b;      /* gris medio */
+  --color-muted: #6b675f;      /* texto secundario */
+  --color-ink-soft: #2a2927;   /* negro suave */
+  --color-ink: #0d0d0c;        /* negro */
+}
+
+@theme inline {
+  --font-sans: var(--font-montserrat);
+  --font-serif: var(--font-playfair);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+}
+
+/* Texto pequeño, en mayúsculas y espaciado (los títulos chiquitos sobre cada sección). */
+@utility eyebrow {
+  @apply text-xs font-medium uppercase tracking-[0.2em] text-muted;
+}
+
+/* Contenedor centrado con ancho máximo y márgenes que crecen con la pantalla. */
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+}
